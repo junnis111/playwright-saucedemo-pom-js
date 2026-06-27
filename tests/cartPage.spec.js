@@ -69,8 +69,8 @@ test.describe("Cart Page Validation", () => {
         await expect(cartProducts).toEqual(getSpecificProdctDetails)
 
     })
-//Validate remove product functionality
-    test("Validate specific products added to the cart page", async ({ page }) => {
+
+    test("Validate remove product functionality", async ({ page }) => {
 
         await productPageObj.addSpecificProductToCart(productsToCart)
         await productPageObj.clickOnCartLink()
