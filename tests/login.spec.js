@@ -1,6 +1,6 @@
 import {test, expect} from '@playwright/test';
-import {LoginPage} from '../pages/loginPage';
-import {BASEURL, USERNAME, PASSWORD} from '../utils/envConfig';
+import {LoginPage} from '../pages/login-page';
+import {BASEURL, USERNAME, PASSWORD} from '../utils/env-config';
 
 test("Login with valid credentials", async({page}) =>{
     const login = new LoginPage(page);

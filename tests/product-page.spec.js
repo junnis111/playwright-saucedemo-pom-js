@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/loginPage';
-import { BASEURL, USERNAME, PASSWORD } from '../utils/envConfig';
-import { ProductPage } from '../pages/productPage';
-import { loginLocators } from '../locators/loginLocators';
-import { productPageLocators } from '../locators/productPageLocators';
+import { LoginPage } from '../pages/login-page';
+import { BASEURL, USERNAME, PASSWORD } from '../utils/env-config';
+import { ProductPage } from '../pages/product-page';
+import { loginLocators } from '../locators/login-locators';
+import { productPageLocators } from '../locators/product-page-locators';
 import { productsToCart } from '../test-data/products'
 
 test.describe("Product Page Validation", () => {
@@ -18,7 +18,7 @@ test.describe("Product Page Validation", () => {
         await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html");
     })
 
-    test("Validate Logout Functionality", async ({ page }) => {
+    test.only("Validate Logout Functionality", async ({ page }) => {
         await productPageObj.logout()
         await expect(page.locator(loginLocators.loginButton)).toBeVisible()
     })

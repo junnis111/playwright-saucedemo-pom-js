@@ -6,7 +6,7 @@ import { loginLocators } from '../locators/login-locators';
 import { productPageLocators } from '../locators/product-page-locators';
 import { productsToCart } from '../test-data/products'
 import { cartPage } from '../pages/cart-page';
-import { checkoutData } from '../test-data/checkoutData';
+import { checkoutData } from '../test-data/checkout-data';
 import { CheckoutPage } from '../pages/checkout-page';
 import { checkoutPageLocators } from '../locators/checkout-page-locators';
 import { error } from 'node:console';

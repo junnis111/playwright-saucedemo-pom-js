@@ -9,6 +9,7 @@ export class ProductPage {
 
     async logout() {
         await this.page.locator(productPageLocators.settingIcon).click()
+        await this.page.waitForTimeout(2000)
         await this.page.locator(productPageLocators.logout).click()
     }
 
