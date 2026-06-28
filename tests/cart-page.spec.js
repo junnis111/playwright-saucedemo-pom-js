@@ -1,11 +1,11 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/loginPage';
-import { BASEURL, USERNAME, PASSWORD } from '../utils/envConfig';
-import { ProductPage } from '../pages/productPage';
-import { loginLocators } from '../locators/loginLocators';
-import { productPageLocators } from '../locators/productPageLocators';
+import { LoginPage } from '../pages/login-page';
+import { BASEURL, USERNAME, PASSWORD } from '../utils/env-config';
+import { ProductPage } from '../pages/product-page';
+import { loginLocators } from '../locators/login-locators';
+import { productPageLocators } from '../locators/product-page-locators';
 import { productsToCart } from '../test-data/products'
-import { cartPage } from '../pages/cartPage';
+import { cartPage } from '../pages/cart-page';
 
 test.describe("Cart Page Validation", () => {
     let loginPageObj;

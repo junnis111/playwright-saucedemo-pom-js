@@ -1,5 +1,5 @@
 import { page } from "@playwright/test"
-import { cartPageLocators } from "../locators/cartPageLocators"
+import { cartPageLocators } from "../locators/cart-page-locators"
 
 export class cartPage {
     constructor(page) {

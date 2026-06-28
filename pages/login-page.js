@@ -1,4 +1,4 @@
-import { loginLocators } from '../locators/loginLocators'
+import { loginLocators } from '../locators/login-locators'
 
 export class LoginPage {
     constructor(page) {

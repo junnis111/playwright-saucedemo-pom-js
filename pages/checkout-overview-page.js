@@ -1,5 +1,5 @@
 import {page} from '@playwright/test'
-import { checkoutOverviewLocators } from '../locators/checkoutOverviewLocators'
+import { checkoutOverviewLocators } from '../locators/checkout-overview-locators'
 
 export class CheckoutOverviewPage{
    constructor(page) {
