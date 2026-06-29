@@ -14,5 +14,6 @@ export const productPageLocators = {
     filterNameZtoA: "//option[@value='za']",
     filterPriceLowToHigh: "option[value='lohi']",
     filterPriceHighToLow: "option[value='hilo']",
-    cartLink: ".shopping_cart_link"
+    cartLink: ".shopping_cart_link",
+    inventoryList: ".inventory_list"
 }

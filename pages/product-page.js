@@ -46,6 +46,7 @@ export class ProductPage {
     }
 
     async addSpecificProductToCart(productNames) {
+        await this.page.locator(productPageLocators.inventoryList).waitFor({ state: 'visible' })
         const addProducts = this.page.locator(productPageLocators.productsName)
 
         const count = await addProducts.count()

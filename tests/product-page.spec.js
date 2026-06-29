@@ -18,7 +18,7 @@ test.describe("Product Page Validation", () => {
         await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html");
     })
 
-    test.only("Validate Logout Functionality", async ({ page }) => {
+    test("Validate Logout Functionality", async ({ page }) => {
         await productPageObj.logout()
         await expect(page.locator(loginLocators.loginButton)).toBeVisible()
     })
