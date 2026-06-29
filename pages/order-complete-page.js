@@ -1,5 +1,5 @@
 import { page } from '@playwright/test'
-import { orderCompleteLocators } from '../locators/order-complete-locators'
+import { orderCompleteLocators } from '../test jk/order-complete-locators'
 
 export class OrderCompletePage {
     constructor(page) {

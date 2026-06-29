@@ -1,5 +1,5 @@
 import { error } from "node:console";
-import { productPageLocators } from "../locators/product-page-locators";
+import { productPageLocators } from "../test jk/product-page-locators";
 
 
 export class ProductPage {
