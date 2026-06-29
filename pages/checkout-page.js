@@ -1,6 +1,6 @@
 import { page } from '@playwright/test'
-import { checkoutPageLocators } from '../test jk/checkout-page-locators'
-import { cartPageLocators } from '../test jk/cart-page-locators'
+import { checkoutPageLocators } from '../locators/checkout-page-locators'
+import { cartPageLocators } from '../locators/cart-page-locators'
 
 export class CheckoutPage{
     constructor(page){

@@ -2,8 +2,8 @@ import { test, expect } from '@playwright/test';
 import { LoginPage } from '../pages/login-page';
 import { BASEURL, USERNAME, PASSWORD } from '../utils/env-config';
 import { ProductPage } from '../pages/product-page';
-import { loginLocators } from '../test jk/login-locators';
-import { productPageLocators } from '../test jk/product-page-locators';
+import { loginLocators } from '../locators/login-locators';
+import { productPageLocators } from '../locators/product-page-locators';
 import { productsToCart } from '../test-data/products'
 
 test.describe("Product Page Validation", () => {
